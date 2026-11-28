@@ -1,0 +1,147 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: darkblue;
+    text-align: center;
+}
+
+h1 {
+    color: darkred;
+}
+
+p {
+    font-size: 18px;
+}
+
+img {
+    border: 3px solid black;
+    padding: 5px;
+    width: 200px;
+    height: auto;
+}
+
+table {
+    border: 2px solid black;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+ul, ol {
+    text-align: left;
+    display: inline-block;
+    padding-left: 40px;
+}
+
+li {
+    text-align: left;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, #dbeafe, #e0f2fe);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1e3a8a;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #1e40af;
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #60a5fa;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+h2 {
+    color: #1d4ed8;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+img {
+    width: 220px;
+    border: 4px solid white;
+    padding: 5px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
+
+ul, ol {
+    display: inline-block;
+    text-align: left;
+    padding-left: 40px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px 35px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+li {
+    padding: 3px;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    width: 80%;
+    max-width: 650px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #bfdbfe;
+    padding: 12px;
+}
+
+tr:hover {
+    background-color: #eff6ff;
+}
